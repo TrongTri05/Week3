@@ -1,0 +1,5 @@
+
+{
+  "name": "GoChat Real-time Messaging",
+  "description": "A comprehensive exercise solution for a real-time chat application using Go (Backend), SQL Server (Database), and React (Frontend). Includes WebSocket communication, presence tracking, and message history."
+}
